@@ -2,8 +2,8 @@
 
 Cybersecurity undergraduate at the **University of Wollongong in Dubai (UOWD)** focused on **local-first AI systems**, **LLM quantization & inference infrastructure**, **static AST analysis**, and **hardened Arch Linux engineering**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/YOUR-HF-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hisham-qattan-627a05436)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/HishMish)
 
 ---
 
