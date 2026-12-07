@@ -9,7 +9,7 @@ Cybersecurity undergraduate at the **University of Wollongong in Dubai (UOWD)** 
 
 ### Featured Work
 
-- **[`local-agent-harness`](https://github.com/hishmish-md/local-agent-harness)** *(Rust & Python — Active Development)*
+- **[Artemis Agent (`artemis-agent`)](https://github.com/hishmish-md/artemis-agent)** *(Rust & Python — Active Development)*
   Ground-up, local-first AI agent harness designed for offline, security-critical desktop workflows. Enforces fail-closed offline execution, strict schema-gated preview boundaries, SHA-256 plan consent binding, epoch-validated stop-acknowledgments, and guest isolation invariants.
 
 - **Local LLM Fine-Tuning & Quantization Infrastructure**
